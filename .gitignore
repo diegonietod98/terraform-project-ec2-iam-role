@@ -1,0 +1,42 @@
+# ==========================================================
+# 👨‍💻 Gitignore para proyectos Terraform en AWS
+# Autor: Diego Nieto
+# ==========================================================
+
+# 🔑 Claves privadas y credenciales
+*.pem
+*.ppk
+*.Identifier
+*.key
+*.crt
+*.der
+
+# ⚙️ Archivos de estado de Terraform (sólo locales, no versionar)
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+
+# 🔄 Archivos de contexto/lock
+.terraform/
+.terraform.lock.hcl
+
+# 💾 Backups automáticos de Terraform
+*.backup
+
+# 📝 Logs locales
+*.log
+
+# 🖥️ Archivos del sistema
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 🛠️ Archivos de edición temporal
+*.swp
+*.swo
+*.tmp
+~*
+
+# 🗑️ Carpeta de salida (si usaras Terragrunt o exportaciones locales)
+output/
